@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 26% 96%;
+  --foreground: 223 28% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 223 28% 13%;
+  --muted: 42 18% 90%;
+  --muted-foreground: 220 10% 39%;
+  --border: 36 16% 82%;
+  --primary: 353 74% 36%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 183 42% 32%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 70% 42%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(27, 94, 94, 0.12), transparent 28rem),
+    linear-gradient(180deg, hsl(var(--background)), #ffffff 48rem);
+  color: hsl(var(--foreground));
+  font-feature-settings: "ss01" on, "cv01" on;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(rgba(31, 41, 55, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 41, 55, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.metric-spark {
+  background: linear-gradient(135deg, rgba(177, 28, 46, 0.14), rgba(31, 109, 109, 0.14));
+}
